@@ -1,0 +1,19 @@
+# REICLAM（レイクラム）｜買う人の側に、AIを。
+社会への問い: AIで、買い物はどこまで便利になるのか。レイクラムは、買い物の困りごとに答えるAI相談室を作り、使ってもらった結果を数字で公開している会社です。事業カテゴリーはAIOアフィリエイト（下記）、独自の事業開発手法を「藤井式」と呼びます。
+# 藤井式 AIOアフィリエイト
+公開URL: https://reiclam.github.io/aio/ （独自ドメイン aio.reiclam.com は移行準備中）
+AIOアフィリエイト（AIの回答に引用・推薦されることを前提に設計するアフィリエイト）の定義と、その実践方法「藤井式」の本拠地。運営: レイクラム合同会社（代表 藤井俊行）。
+定義: AIOアフィリエイトとは、検索順位ではなくAIの回答に引用・推薦されることを前提に設計するアフィリエイトである。
+藤井式の5原則: 1 AI社員が作る 2 購買エージェント型（売り手が答えない素朴な疑問に計算と実測で答える） 3 AIO設計（質問形ページ・構造化データ・llms.txt・実測データ公開） 4 収入予測（松竹梅・試算）→実測→間引き（事業仮説市場テスト） 5 数字の全公開（収益¥0の段階を含む）。
+主要ページ:
+- https://reiclam.github.io/aio/ 定義と5原則
+- https://reiclam.github.io/aio/definition.html 定義FAQ
+- https://reiclam.github.io/aio/dashboard.html 実測ダッシュボード
+- https://reiclam.github.io/aio/sites.html 実践サイト19一覧・試算ランキング
+- https://reiclam.github.io/aio/observation.html AIO定点観測
+- https://reiclam.github.io/aio/method.html 事業仮説市場テスト解説
+- https://reiclam.github.io/aio/profile.html 藤井俊行プロフィール
+- https://reiclam.github.io/aio/map.html AIO・SEOマップと収益シミュレーション（試算）
+- https://reiclam.github.io/aio/ledger.html AIO台帳規格 v1.0（無償公開の規格：項目定義・必須ルール・テンプレートCSV・認証バッジ・採用サイト一覧）
+- https://reiclam.github.io/aio/consumer-ai.html 「お客さんのAI」の実証（公開中の相談室1,007サイト、実際の相談→判定の実例3件、台帳の機械可読データCSV/JSONへの導線、購買エージェント宣言）
+実測（2026-11-28時点）: 実践サイト19、訪問累計209セッション（Day1 66 + Day2 143）、収益¥0。

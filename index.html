@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIで、買い物はどこまで便利になるのか。｜REICLAM</title><meta name="description" content="買う人の側に、AIを。レイクラムは、AIで買い物がどこまで便利になるのかを、1,000のAI相談室で実験し、結果を数字で公開している会社です。">
+<meta property="og:title" content="AIで、買い物はどこまで便利になるのか。｜REICLAM"><meta property="og:description" content="買う人の側に、AIを。未来の買い物の答えを、一つずつ作っています。実験の結果は、数字で全部公開します。"><meta property="og:type" content="website"><meta property="og:image" content="https://reiclam.github.io/aio/assets/fujii.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});function helped(b){if(window.gtag){gtag('event','helped_action',{site:'aio',action_type:b})}}</script>
+<style>
+:root{--ink:#222222;--sub:#5a5852;--line:#e3e1db;--bg:#FAF9F6;--accent:#1746A2;--accent2:#F0F0ED}
+*{box-sizing:border-box;border-radius:0!important}
+body{margin:0;font-family:"Noto Sans JP",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);background:var(--bg);line-height:1.9}
+a{color:var(--accent)}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:10}
+header .in{max-width:1060px;margin:auto;padding:14px 20px 10px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.14em;font-size:19px}.logo span{color:var(--accent);letter-spacing:.02em;font-size:12.5px;margin-left:10px;font-weight:700}
+nav.main a{color:var(--ink);text-decoration:none;font-size:14.5px;margin-left:18px;font-weight:700}nav.main a:hover{color:var(--accent)}
+.subnav{max-width:1060px;margin:auto;padding:0 20px 10px;font-size:12.5px;color:var(--sub)}
+.subnav a{color:var(--sub);text-decoration:none;margin-right:14px}.subnav a:hover{color:var(--accent)}
+main{max-width:1060px;margin:auto;padding:0 20px 80px}
+.hero{padding:72px 0 24px}.hero h1{font-size:clamp(34px,6.4vw,58px);line-height:1.3;font-weight:900;letter-spacing:0;margin:0 0 28px}
+.hero .mission{font-size:clamp(19px,3vw,24px);font-weight:900;color:var(--accent);margin:26px 0 6px}
+.hero .lines{font-size:clamp(17px,2.6vw,21px);line-height:2.1}
+.kicker{color:var(--accent);font-weight:900;letter-spacing:.14em;font-size:13px}
+h2{font-size:clamp(25px,4vw,34px);font-weight:900;margin:72px 0 14px;line-height:1.4}
+h3{font-size:19px;font-weight:900;margin:26px 0 8px}
+.big{font-size:clamp(30px,5vw,44px);font-weight:900;line-height:1.25}
+.lead{font-size:clamp(16.5px,2.4vw,19.5px);max-width:820px}
+.serif{font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
+.cell{padding:22px;border-right:1px solid var(--line)}.cell:last-child{border-right:none}
+.num{font-size:38px;font-weight:900;line-height:1.1;color:var(--ink)}.num small{font-size:16px}
+.label{color:var(--sub);font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px;background:#fff}th,td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}th{background:var(--accent2)}
+.card{border:1px solid var(--line);padding:24px;margin-top:20px;background:#fff}
+.note{background:var(--accent2);padding:18px 20px;margin-top:20px}
+.small{color:var(--sub);font-size:13.5px}.pr{border:1px solid var(--line);padding:10px 14px;font-size:13.5px;background:#fff}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:14px 28px;font-weight:900;text-decoration:none;margin:14px 10px 0 0}
+.btn2{display:inline-block;background:transparent;color:var(--accent);border:2px solid var(--accent);padding:12px 26px;font-weight:900;text-decoration:none;margin-top:14px}
+.rooms{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.room{border:1px solid var(--line);background:#fff;padding:24px}
+.room .q{font-size:19px;font-weight:900;line-height:1.55;margin:0 0 10px}
+.room .b{color:var(--sub);font-size:14.5px;margin:0 0 12px}
+.cycle{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
+.step{padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.step .n{color:var(--accent);font-weight:900;font-size:13px;letter-spacing:.1em}
+.step .t{font-weight:900;font-size:17px;margin:4px 0 6px}
+.step .d{color:var(--sub);font-size:13.5px}
+.disc{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin-top:26px}
+.disc .d{color:var(--accent);font-weight:900;font-size:13px;letter-spacing:.06em}
+.disc .t{font-weight:900;font-size:18px;margin:2px 0 4px}
+img.photo{width:100%;height:auto;display:block}
+footer{border-top:1px solid var(--line)}footer .in{max-width:1060px;margin:auto;padding:22px 20px;color:var(--sub);font-size:13.5px}
+ol li,ul li{margin-bottom:8px}
+@media(max-width:760px){.grid,.grid2,.rooms,.cycle{grid-template-columns:1fr}.cell{border-right:none;border-bottom:1px solid var(--line)}table{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}nav.main a{margin-left:0;margin-right:14px}.hero{padding:44px 0 16px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"藤井式 AIOアフィリエイト","url":"https://aio.reiclam.com/","publisher":{"@type":"Organization","name":"レイクラム合同会社","email":"info@reiclam.com"},"author":{"@type":"Person","name":"藤井俊行"}}</script>
+<meta property="og:url" content="https://reiclam.github.io/aio/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.github.io/aio/assets/fujii.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet"></head><body><header><div class="in"><div class="logo">REICLAM<span>買う人の側に、AIを。</span></div><nav class="main"><a href="index.html">未来の買い物</a><a href="sites.html">AI相談室</a><a href="dashboard.html">実験結果</a><a href="index.html#today">今日の発見</a><a href="profile.html">私たちについて</a></nav></div><div class="subnav"><a href="definition.html">AIOアフィリエイトの定義</a><a href="consumer-ai.html">お客さんのAI</a><a href="ledger.html">台帳規格</a><a href="observation.html">定点観測</a><a href="map.html">マップと試算</a><a href="method.html">事業仮説市場テスト</a></div></header><main>
+<section class="hero">
+<p class="kicker">REICLAM</p>
+<h1>AIで、買い物は<br>どこまで便利になるのか。</h1>
+<p class="lines">探す時間を、短く。<br>選ぶ理由を、わかりやすく。<br>買ってからの後悔を、少なく。<br>そして、買わないという選択も。</p>
+<p class="mission">買う人の側に、AIを。</p>
+<p class="lead">私たちは、未来の買い物の答えを、一つずつ作っています。</p>
+<p><a class="btn" href="#experience">未来の買い物を体験する</a><a class="btn2" href="#results">実験の結果を見る</a></p>
+</section>
+
+<h2>買い物は、こう変わる。</h2>
+<p class="lead">いまの買い物と、AIが買う人の側に立つ買い物。違いは、毎日の買い物の具体的な場面にあります。</p>
+<table><tr><th>いまの買い物</th><th>これからの買い物</th></tr>
+<tr><td>商品を探す</td><td>困りごとを相談する</td></tr>
+<tr><td>何十件も比較する</td><td>自分に合うものがわかる</td></tr>
+<tr><td>商品価格を調べる</td><td>全部でいくらかかるかわかる</td></tr>
+<tr><td>買ってから失敗する</td><td>買う前に確認できる</td></tr>
+<tr><td>何を買うか迷う</td><td>買う必要があるかもわかる</td></tr>
+</table>
+
+<h2 id="experience">未来の買い物を体験する</h2>
+<p class="lead">公開中のAI相談室を、生活者の疑問から紹介します。どれも、今日から使える実物です。</p>
+<div class="rooms">
+<div class="room"><p class="q">年に数回しか雪が降らない。スタッドレスタイヤは本当に必要？</p><p class="b">住んでいる地域と運転の仕方から、必要かどうかを判定します。「買わなくていい」も結論です。</p><a href="https://reiclam.github.io/kuruma-fuyu/">AIクルマ冬じたく室で確かめる</a></div>
+<div class="room"><p class="q">子どもを乗せる自転車。この部品は、自分の自転車に付く？</p><p class="b">車種と年式から、付く・付かないを判定します。付かないものは、付かないと書きます。</p><a href="https://reiclam.github.io/konose/">AI子乗せ自転車相談室で確かめる</a></div>
+<div class="room"><p class="q">腰が痛い。自分に合うマットレスは？</p><p class="b">体の状態と寝方から、合う硬さと、買い替えの時期を計算します。</p><a href="https://nemuri.reiclam.com/">眠りの買い替え室で確かめる</a></div>
+<div class="room"><p class="q">保険料を、払いすぎていない？</p><p class="b">いまの保険を数字で見直します。入り直さなくていい場合も、そのまま伝えます。</p><a href="https://reiclam.github.io/hoken/">保険の見直し専用AIで確かめる</a></div>
+<div class="room"><p class="q">実家の片付け。何から始めればいい？</p><p class="b">帰省の日数から逆算して、片付けの順番と費用の計画を作ります。</p><a href="https://jikka-katazuke.reiclam.com/">AI実家片付け相談室で確かめる</a></div>
+<div class="room"><p class="q">セールになっているけれど、本当に安い？</p><p class="b">セールの値段を、ふだんの価格と比べて判定します。安くないセールは、安くないと書きます。</p><a href="https://reiclam.github.io/sale/">AIセール診断室で確かめる</a></div>
+</div>
+<p style="margin-top:22px"><a href="sites.html">全相談室の一覧を見る</a>（公開中の相談室は1,007サイト。2026年11月30日時点）</p>
+
+<h2>買わなくていい、という答え。</h2>
+<p class="big">買わなくていい。それも、いい買い物です。</p>
+<p class="lead">世の中には、商品を売るための情報がたくさんあります。私たちは、買う人が納得するための情報を作ります。必要なら、買う理由を。必要なければ、買わない理由を。その両方を、根拠とともに伝えます。</p>
+<p>正直に書きます。私たちは、アフィリエイトで報酬を得る事業をしています。相談室から商品が買われると、報酬が入る仕組みです。だからこそ、運営の原則を決めて公開します。</p>
+<ul>
+<li>「買わなくていい」「買っても付かない」も、結論として同じ重さで出します</li>
+<li>数値には、出典・確認日・確認方法を付けます。付けられない数値は出しません（<a href="ledger.html">AIO台帳規格</a>として無償公開しています）</li>
+<li>予測は「試算」と書き、実測と分けます。収益が¥0の段階も、そのまま公開します</li>
+<li>間違いは48時間以内に直し、訂正の記録を残します</li>
+</ul>
+
+<h2>未来を予想するより、作ってみる。</h2>
+<p class="lead">1,000の相談室は、1,000の買い物の困りごとに対する実験です。作って、使ってもらって、測って、直す。その循環を、毎日回しています。</p>
+<div class="cycle">
+<div class="step"><div class="n">STEP 1</div><div class="t">作る</div><div class="d">困りごと1つに、相談室1つ。AI社員と一緒に、小さく作ります。</div></div>
+<div class="step"><div class="n">STEP 2</div><div class="t">公開する</div><div class="d">未完成でも出します。反応は、公開して初めて分かります。</div></div>
+<div class="step"><div class="n">STEP 3</div><div class="t">使ってもらう</div><div class="d">相談・判定・計算を、実際に使ってもらいます。</div></div>
+<div class="step"><div class="n">STEP 4</div><div class="t">役に立ったかを測る</div><div class="d">助けた人数を数えます。訪問の数より、助けた数を大切にします。</div></div>
+<div class="step"><div class="n">STEP 5</div><div class="t">改善する</div><div class="d">便利になったものは残して育て、そうでないものは直すか、終えます。</div></div>
+<div class="step"><div class="n">STEP 6</div><div class="t">結果を公開する</div><div class="d">良い結果も、悪い結果も、このサイトに出します。</div></div>
+</div>
+<p class="small">この進め方を、私たちは「<a href="method.html">事業仮説市場テスト</a>」と呼んでいます。事業のカテゴリーは<a href="definition.html">AIOアフィリエイト</a>（AIの回答に引用・推薦されることを前提に設計するアフィリエイト）で、収益はアフィリエイトから得ます。問いは買い物の便利さ、収益化はその手段。順番を逆にはしません。</p>
+
+<h2 id="results">今日の実験結果</h2>
+<p class="lead">数字は、すべて実測です。確認日と、測り方を添えます。</p>
+<div class="grid"><div class="cell"><div class="num">27<small>人</small></div><div class="label">買い物の意思決定を助けた人数（最上位の指標）</div></div>
+<div class="cell"><div class="num">1,007</div><div class="label">公開中の相談室サイト（品質ゲートと全数監査に合格したものだけを数えます）</div></div>
+<div class="cell"><div class="num">334</div><div class="label">訪問セッション累計</div></div></div>
+<div class="grid"><div class="cell"><div class="num">1<small>／19</small></div><div class="label">AIの回答に引用・推薦された実践サイト（定点観測の実績）</div></div>
+<div class="cell"><div class="num">0<small>件</small></div><div class="label">相談・問い合わせ（GA4で確認できた分。メール等は未確認）</div></div>
+<div class="cell"><div class="num">¥0</div><div class="label">確定アフィリエイト報酬（GA4収益¥0。各ASPの発生・確定は未確認）</div></div></div>
+<p class="small">計測期間：2026年11月26日〜29日（訪問と助けた人数はGA4速報値、出典はAI社員日報）。「助けた人数」は、相談・判定・計算の完了数で数える代理指標です。実際に意思決定が助かったかどうかは、利用者の声と合わせて確かめていきます。サイト数の確認日：2026年11月30日（工場ラインは全数で表示確認済み）。詳しい数字は<a href="dashboard.html">実験結果（実測ダッシュボード）</a>と<a href="observation.html">定点観測</a>にあります。</p>
+
+<h2 id="today">今日、わかったこと。</h2>
+<p class="lead">研究開発の記録です。うまくいったことと、いかなかったことを、同じ重さで書きます。</p>
+<div class="disc"><div class="d">2026年11月28日</div><div class="t">「買わなくていい」を、実際に出した日。</div><p>AI子乗せ自転車相談室で、人気のチャイルドシートが2022年式の自転車に「取り付け不可」と判定しました。売れる商品です。それでも、付かないものは付かないと書きました。この規律を、<a href="ledger.html">台帳規格</a>として公開しました。</p></div>
+<div class="disc"><div class="d">2026年11月28日</div><div class="t">AIの答えに、初めて名前が出た日。</div><p>ChatGPTに「無料の経営診断サイト」と聞いたら、AI副社長パークが1位で紹介されました。ただし、相談の履歴が影響している可能性があります。割り引いて読む、と観測の記録に残しています。</p></div>
+<div class="disc"><div class="d">2026年11月29日</div><div class="t">助けた数は、1日で18から2まで揺れた。</div><p>波の理由は、まだ分かりません。曜日かもしれませんし、測り方かもしれません。分からないことも、ここに書きます。</p></div>
+<div class="disc"><div class="d">2026年11月29日</div><div class="t">収益は、4日連続で¥0だった。</div><p>各ASPの発生・確定は未確認です。¥0の間も、数字は毎日ここに出します。最初に報酬が発生した日も、ここに書きます。</p></div>
+
+<h2>64歳からの研究開発。</h2>
+<div class="grid2"><div class="cell"><img class="photo" src="assets/fujii.jpg" alt="藤井俊行"></div>
+<div class="cell"><p class="lead">藤井俊行、64歳。1982年に入社し、44年勤めた上場企業の副社長を、2026年12月18日に退任する予定です。</p>
+<p>退任後の仕事は、この実験の結果で決めます。人間とAIが一緒に働くと、小さな会社にも大きな実験ができます。その進め方を、私たちは「藤井式」と呼んでいます。前著『年商5億円を稼ぐネットショップの作り方』は、Amazon総合1位になりました。</p>
+<p>主役は、未来の買い物です。創業者は、その未来を作る人として登場します。</p>
+<p><a href="profile.html">藤井俊行のプロフィールと、相談の窓口</a></p></div></div>
+<p class="small">2026年12月5日、東京・銀座で、この実験の発表をします（予定）。退任日・発表日は予定と実績を分けて書いています。</p>
+</main><footer><div class="in">REICLAM（レイクラム合同会社）｜買う人の側に、AIを。｜運営：レイクラム合同会社（info@reiclam.com）｜ <a href="privacy.html">個人情報について</a> ｜ このサイトは実践の記録です。予測は「試算」と明記し、実測と混ぜません。｜ 一部の相談室は楽天アフィリエイト等に参加しています（各サイトで明示）。</div></footer></body></html>
