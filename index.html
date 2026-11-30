@@ -34,6 +34,9 @@ table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px;backgro
 .small{color:var(--sub);font-size:13.5px}.pr{border:1px solid var(--line);padding:10px 14px;font-size:13.5px;background:#fff}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:14px 28px;font-weight:900;text-decoration:none;margin:14px 10px 0 0}
 .btn2{display:inline-block;background:transparent;color:var(--accent);border:2px solid var(--accent);padding:12px 26px;font-weight:900;text-decoration:none;margin-top:14px}
+.room img.shot{width:100%;height:170px;object-fit:cover;object-position:top;display:block;margin:-24px -24px 16px;width:calc(100% + 48px)}
+.heroimg{width:100%;height:400px;object-fit:cover;object-position:top;display:block;margin-top:34px;border:1px solid var(--line)}
+@media(max-width:760px){.heroimg{height:200px}}
 .rooms{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
 .room{border:1px solid var(--line);background:#fff;padding:24px}
 .room .q{font-size:19px;font-weight:900;line-height:1.55;margin:0 0 10px}
@@ -60,6 +63,8 @@ ol li,ul li{margin-bottom:8px}
 <p class="mission">買う人の側に、AIを。</p>
 <p class="lead">私たちは、未来の買い物の答えを、一つずつ作っています。</p>
 <p><a class="btn" href="#experience">未来の買い物を体験する</a><a class="btn2" href="#results">実験の結果を見る</a></p>
+<img class="heroimg" src="assets/rooms/konose.png" alt="AI子乗せ自転車相談室の実際の画面">
+<p class="small">写真は、公開中の相談室の実際の画面です（AI子乗せ自転車相談室）。</p>
 </section>
 
 <h2>買い物は、こう変わる。</h2>
@@ -75,12 +80,12 @@ ol li,ul li{margin-bottom:8px}
 <h2 id="experience">未来の買い物を体験する</h2>
 <p class="lead">公開中のAI相談室を、生活者の疑問から紹介します。どれも、今日から使える実物です。</p>
 <div class="rooms">
-<div class="room"><p class="q">年に数回しか雪が降らない。スタッドレスタイヤは本当に必要？</p><p class="b">住んでいる地域と運転の仕方から、必要かどうかを判定します。「買わなくていい」も結論です。</p><a href="https://reiclam.github.io/kuruma-fuyu/">AIクルマ冬じたく室で確かめる</a></div>
-<div class="room"><p class="q">子どもを乗せる自転車。この部品は、自分の自転車に付く？</p><p class="b">車種と年式から、付く・付かないを判定します。付かないものは、付かないと書きます。</p><a href="https://reiclam.github.io/konose/">AI子乗せ自転車相談室で確かめる</a></div>
-<div class="room"><p class="q">腰が痛い。自分に合うマットレスは？</p><p class="b">体の状態と寝方から、合う硬さと、買い替えの時期を計算します。</p><a href="https://nemuri.reiclam.com/">眠りの買い替え室で確かめる</a></div>
-<div class="room"><p class="q">保険料を、払いすぎていない？</p><p class="b">いまの保険を数字で見直します。入り直さなくていい場合も、そのまま伝えます。</p><a href="https://reiclam.github.io/hoken/">保険の見直し専用AIで確かめる</a></div>
-<div class="room"><p class="q">実家の片付け。何から始めればいい？</p><p class="b">帰省の日数から逆算して、片付けの順番と費用の計画を作ります。</p><a href="https://jikka-katazuke.reiclam.com/">AI実家片付け相談室で確かめる</a></div>
-<div class="room"><p class="q">セールになっているけれど、本当に安い？</p><p class="b">セールの値段を、ふだんの価格と比べて判定します。安くないセールは、安くないと書きます。</p><a href="https://reiclam.github.io/sale/">AIセール診断室で確かめる</a></div>
+<div class="room"><img class="shot" src="assets/rooms/kuruma.png" alt="相談室の画面"><p class="q">年に数回しか雪が降らない。スタッドレスタイヤは本当に必要？</p><p class="b">住んでいる地域と運転の仕方から、必要かどうかを判定します。「買わなくていい」も結論です。</p><a href="https://reiclam.github.io/kuruma-fuyu/">AIクルマ冬じたく室で確かめる</a></div>
+<div class="room"><img class="shot" src="assets/rooms/konose.png" alt="相談室の画面"><p class="q">子どもを乗せる自転車。この部品は、自分の自転車に付く？</p><p class="b">車種と年式から、付く・付かないを判定します。付かないものは、付かないと書きます。</p><a href="https://reiclam.github.io/konose/">AI子乗せ自転車相談室で確かめる</a></div>
+<div class="room"><img class="shot" src="assets/rooms/nemuri.png" alt="相談室の画面"><p class="q">腰が痛い。自分に合うマットレスは？</p><p class="b">体の状態と寝方から、合う硬さと、買い替えの時期を計算します。</p><a href="https://nemuri.reiclam.com/">眠りの買い替え室で確かめる</a></div>
+<div class="room"><img class="shot" src="assets/rooms/hoken.png" alt="相談室の画面"><p class="q">保険料を、払いすぎていない？</p><p class="b">いまの保険を数字で見直します。入り直さなくていい場合も、そのまま伝えます。</p><a href="https://reiclam.github.io/hoken/">保険の見直し専用AIで確かめる</a></div>
+<div class="room"><img class="shot" src="assets/rooms/jikka.png" alt="相談室の画面"><p class="q">実家の片付け。何から始めればいい？</p><p class="b">帰省の日数から逆算して、片付けの順番と費用の計画を作ります。</p><a href="https://jikka-katazuke.reiclam.com/">AI実家片付け相談室で確かめる</a></div>
+<div class="room"><img class="shot" src="assets/rooms/sale.png" alt="相談室の画面"><p class="q">セールになっているけれど、本当に安い？</p><p class="b">セールの値段を、ふだんの価格と比べて判定します。安くないセールは、安くないと書きます。</p><a href="https://reiclam.github.io/sale/">AIセール診断室で確かめる</a></div>
 </div>
 <p style="margin-top:22px"><a href="sites.html">全相談室の一覧を見る</a>（公開中の相談室は1,007サイト。2026年11月30日時点）</p>
 
